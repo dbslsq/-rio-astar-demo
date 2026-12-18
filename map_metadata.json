@@ -1,0 +1,24 @@
+{
+  "city": "Rio de Janeiro",
+  "area": "Centro, Lapa, Flamengo, Botafogo, Urca",
+  "bbox_left_bottom_right_top": [
+    -43.216,
+    -22.96,
+    -43.142,
+    -22.892
+  ],
+  "center_lat_lon": [
+    -22.925,
+    -43.183
+  ],
+  "crs": "EPSG:4326",
+  "network_type": "drive",
+  "largest_strongly_connected_component": true,
+  "nodes": 2701,
+  "edges": 4860,
+  "demo_pairs": 10,
+  "successful_routes": 10,
+  "source": "OpenStreetMap contributors",
+  "source_url": "https://www.openstreetmap.org/copyright",
+  "attribution": "© OpenStreetMap contributors, ODbL"
+}
